@@ -35,22 +35,22 @@ Total: **3,539** lines of code across **51** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,065 · **Forks**: 61 · **Open issues**: 117 · **Contributors**: 26
+- **Stars**: 1,067 · **Forks**: 62 · **Open issues**: 117 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 196 · **Open PRs**: 13 · **Closed issues**: 91 · **Open issues**: 26 · **Commits**: 410
+- **Releases**: 12 · **Merged PRs**: 196 · **Open PRs**: 14 · **Closed issues**: 91 · **Open issues**: 26 · **Commits**: 410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 2 | 4 | 0 | 1 | 2 |
-| last60d | 2026-10-06 | 0 | 6 | 7 | 1 | 1 | 13 |
-| 90d | 2026-09-06 | 0 | 7 | 7 | 2 | 2 | 14 |
-| last180d | 2026-06-08 | 0 | 9 | 7 | 3 | 3 | 16 |
-| 360d | 2025-12-10 | 2 | 47 | 12 | 20 | 10 | 70 |
-| last720d | 2024-12-15 | 2 | 88 | 13 | 55 | 19 | 183 |
+| 30d | 2026-11-06 | 0 | 2 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 6 | 8 | 1 | 1 | 0 |
+| 90d | 2026-09-07 | 0 | 7 | 8 | 2 | 2 | 0 |
+| last180d | 2026-06-09 | 0 | 8 | 8 | 3 | 3 | 0 |
+| 360d | 2025-12-11 | 2 | 46 | 13 | 19 | 10 | 0 |
+| last720d | 2024-12-16 | 2 | 88 | 14 | 55 | 19 | 183 |
 
 ## Release assets
 
@@ -64,15 +64,6 @@ Total: **3,539** lines of code across **51** files in the top 5 languages.
 | [clipse_v1.2.1_linux_x11_amd64.tar.gz](https://github.com/savedra1/clipse/releases/download/v1.2.1/clipse_v1.2.1_linux_x11_amd64.tar.gz) | 4.8 MiB | `native/linux/x64` |
 | [clipse_v1.2.1_linux_x11_arm64.tar.gz](https://github.com/savedra1/clipse/releases/download/v1.2.1/clipse_v1.2.1_linux_x11_arm64.tar.gz) | 4.4 MiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/clipse). **8** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.2.1` | ✅ latest |
-| Void | `1.2.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for clipse lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `clipse` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +73,4 @@ Install metadata for clipse lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:59:32Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:23:28Z._
