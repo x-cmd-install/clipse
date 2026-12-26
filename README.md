@@ -45,12 +45,12 @@ Total: **3,539** lines of code across **51** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 9 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 5 | 12 | 0 | 1 | 5 |
-| 90d | 2026-09-26 | 0 | 6 | 13 | 1 | 1 | 13 |
-| last180d | 2026-06-28 | 0 | 7 | 13 | 2 | 3 | 14 |
-| 360d | 2025-12-30 | 1 | 29 | 18 | 15 | 10 | 40 |
-| last720d | 2025-01-04 | 2 | 88 | 19 | 53 | 19 | 183 |
+| 30d | 2026-11-26 | 0 | 0 | 8 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 5 | 12 | 0 | 1 | 5 |
+| 90d | 2026-09-27 | 0 | 6 | 13 | 1 | 1 | 13 |
+| last180d | 2026-06-29 | 0 | 7 | 13 | 2 | 3 | 14 |
+| 360d | 2025-12-31 | 1 | 29 | 18 | 15 | 10 | 40 |
+| last720d | 2025-01-05 | 2 | 88 | 19 | 53 | 19 | 183 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for clipse lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:19:47Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:07:02Z._
