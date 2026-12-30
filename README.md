@@ -35,22 +35,22 @@ Total: **3,539** lines of code across **51** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,071 · **Forks**: 63 · **Open issues**: 117 · **Contributors**: 26
+- **Stars**: 1,071 · **Forks**: 64 · **Open issues**: 117 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 196 · **Open PRs**: 19 · **Closed issues**: 91 · **Open issues**: 26 · **Commits**: 410
+- **Releases**: 12 · **Merged PRs**: 196 · **Open PRs**: 20 · **Closed issues**: 91 · **Open issues**: 26 · **Commits**: 410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 8 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 5 | 11 | 0 | 1 | 2 |
-| 90d | 2026-09-30 | 0 | 6 | 13 | 1 | 1 | 13 |
-| last180d | 2026-07-02 | 0 | 7 | 13 | 2 | 3 | 14 |
-| 360d | 2026-01-03 | 1 | 29 | 18 | 14 | 10 | 39 |
-| last720d | 2025-01-08 | 2 | 88 | 19 | 52 | 19 | 183 |
+| 30d | 2026-11-30 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 5 | 12 | 0 | 1 | 2 |
+| 90d | 2026-10-01 | 0 | 6 | 14 | 1 | 1 | 13 |
+| last180d | 2026-07-03 | 0 | 7 | 14 | 2 | 3 | 14 |
+| 360d | 2026-01-04 | 1 | 29 | 19 | 14 | 10 | 39 |
+| last720d | 2025-01-09 | 2 | 88 | 20 | 52 | 19 | 183 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for clipse lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:19:59Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:43:35Z._
