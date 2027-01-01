@@ -45,12 +45,12 @@ Total: **3,539** lines of code across **51** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 9 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 4 | 12 | 0 | 1 | 2 |
-| 90d | 2026-10-02 | 0 | 6 | 14 | 1 | 1 | 13 |
-| last180d | 2026-07-04 | 0 | 7 | 14 | 2 | 3 | 14 |
-| 360d | 2026-01-05 | 1 | 28 | 19 | 14 | 10 | 39 |
-| last720d | 2025-01-10 | 2 | 88 | 20 | 52 | 19 | 183 |
+| 30d | 2026-12-02 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 2 | 11 | 0 | 1 | 2 |
+| 90d | 2026-10-03 | 0 | 6 | 14 | 1 | 1 | 13 |
+| last180d | 2026-07-05 | 0 | 7 | 14 | 2 | 3 | 14 |
+| 360d | 2026-01-06 | 1 | 28 | 19 | 14 | 9 | 39 |
+| last720d | 2025-01-11 | 2 | 88 | 20 | 52 | 19 | 183 |
 
 ## Release assets
 
@@ -64,6 +64,15 @@ Total: **3,539** lines of code across **51** files in the top 5 languages.
 | [clipse_v1.2.1_linux_x11_amd64.tar.gz](https://github.com/savedra1/clipse/releases/download/v1.2.1/clipse_v1.2.1_linux_x11_amd64.tar.gz) | 4.8 MiB | `native/linux/x64` |
 | [clipse_v1.2.1_linux_x11_arm64.tar.gz](https://github.com/savedra1/clipse/releases/download/v1.2.1/clipse_v1.2.1_linux_x11_arm64.tar.gz) | 4.4 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/clipse). **12** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.2.1` | ✅ latest |
+| Void | `1.2.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for clipse lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `clipse` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +82,4 @@ Install metadata for clipse lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:40:37Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:07:44Z._
